@@ -10,7 +10,10 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
+  "engines": {
+    "node": ">=20.19.0"
+  },
   "devDependencies": {
-    "sass": "^1.80.4"
+    "sass": "^1.102.0"
   }
 }

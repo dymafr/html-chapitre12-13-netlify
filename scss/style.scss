@@ -227,7 +227,6 @@ footer {
       }
     }
     input {
-      outline: 0;
       border: 0;
       min-width: 400px;
       padding: 1rem 2rem;
@@ -238,6 +237,11 @@ footer {
       &::placeholder {
         color: var(--text);
       }
+    }
+    input:focus-visible,
+    button:focus-visible {
+      outline: 3px solid var(--light);
+      outline-offset: 3px;
     }
   }
 }
